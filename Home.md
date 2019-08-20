@@ -59,8 +59,7 @@ CAS is a character animation library. The library is designed to be independent 
 * Open solution and build
 
 ### GCC
- * Open CMD
- * Goto CAS root
-
+* Open CMD
+* Goto CAS root
 * cmake -G "MinGW Makefiles"
 * mingw32-make
