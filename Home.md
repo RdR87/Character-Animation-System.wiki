@@ -8,10 +8,10 @@ CAS is a character animation library. The library is designed to be independent 
  * Intended and optimized for use in 3D real-time applications
 
 ### Animation
- * Unlimited bones per skeleton
+ * Arbitrary bones per skeleton
  * Multiple skins per character
  * Multiple animations per character
- * Unlimited key frames per animation
+ * Arbitrary key frames per animation
  * Animation controls
       * Speed
       * Direction
