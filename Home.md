@@ -13,13 +13,13 @@ CAS is a character animation library. The library is designed to be independent 
  * Multiple animations per character
  * Unlimited key frames per animation
  * Animation controls
-  * Speed
-  * Direction
-  * Weight
-  * Key frame range
-  * Looping:
-     * Continuous
-     * Bounce
+      * Speed
+      * Direction
+      * Weight
+      * Key frame range
+      * Looping:
+         * Continuous
+         * Bounce
  * Animation interpolation
  * Animation mixing
  * Animation blending
@@ -27,9 +27,9 @@ CAS is a character animation library. The library is designed to be independent 
  * Animation synchronization
  * Animation mirroring
  * Animation fading 
-  * Fade in
-  * Fade out
-  * Cross fade between 2 animations
+    * Fade in
+    * Fade out
+    * Cross fade between 2 animations
  * Procedural animation support 
  * Custom (binary) file formats
  * 3DS Max exporters
@@ -39,8 +39,8 @@ CAS is a character animation library. The library is designed to be independent 
  * Per bone/per animation weighting 
  * Per bone/per animation scaling 
  * LOD
-  * Animation update frequency (cache)
-  * Bone locking
+    * Animation update frequency (cache)
+    * Bone locking
  * Custom controllers
  * Inverse Kinematics controller
  * Event callbacks 
@@ -48,11 +48,11 @@ CAS is a character animation library. The library is designed to be independent 
 
 ## Prerequisites
  * C++11 compiler
-  - Visual Studio 2012 or higher
-  - GCC 4.7 or higher
+    * Visual Studio 2012 or higher
+    * GCC 4.7 or higher
 
 ## Dependencies
-- Math library
+* Math library
 
 ## Build
 ### VS 2013+
